@@ -1,0 +1,38 @@
+.singer{
+    width: 50%;
+    background-color: rgba(50, 49, 49, 0.213) ;
+    border-radius: 10px;
+    border: solid 5px wheat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    color: white;
+   
+}
+.discription{
+    padding: 10px;
+color: white;
+}
+.name{
+    margin-bottom: 20px;
+    color: white;
+}
+.helper{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    margin-bottom: 10px;
+    color: white;
+}
+.years{
+    
+    margin-bottom: 20px;
+    color: white;
+    
+}
+.href{
+    text-decoration: none;
+    color: wheat;
+}

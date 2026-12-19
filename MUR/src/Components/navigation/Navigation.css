@@ -1,0 +1,64 @@
+header {
+  
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 64px;
+    height: 64px;
+    background: rgba(10, 10, 10, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 0.5px solid var(--line);
+    width: 100%;
+  /* display: flex;
+  justify-content: center;
+  font-family: sans-serif;
+  text-align: center;
+  width: 100%;
+  background-color: rgb(12, 12, 12);
+  font-family: "Cinzel Decorative", serif; */
+}
+.menu{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.h2 {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 900;
+  letter-spacing: 0.15em;
+  color: var(--text);
+  color: white;
+  padding: 5px;
+  /* padding: 5px;
+  color: white;
+  text-decoration: none; */
+}
+
+li {
+  display: list-item;
+    unicode-bidi: isolate;
+    padding: 5px;
+  /* text-decoration: none;
+  color: white;
+  padding: 5px;
+  font-weight: 800; */
+}
+a{
+  font-family: 'Unbounded', sans-serif;
+    font-size: 0.62rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    /* color: var(--muted); */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover, a:visited{
+  color:white;
+}
