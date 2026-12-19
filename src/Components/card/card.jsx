@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./Card.css";
+import "./card.css";
 import { FaHeadphonesSimple } from "react-icons/fa6";
 
 export const Card = ({href, img}) => {

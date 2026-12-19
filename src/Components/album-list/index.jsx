@@ -1,6 +1,6 @@
 import React from 'react'
 import "./Albumlist.css";
-import { Card } from '../../card';
+import { Card } from '../card/card';
 const albums = [
     {
       picture: "/albums/YouRomantyka.jpg",
