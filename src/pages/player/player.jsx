@@ -1,5 +1,5 @@
 import { MiParticles, Navigation } from "../../Components";
-import "./Player.css";
+import "./player.css";
 export const songs = [
   {
     id: 0,
